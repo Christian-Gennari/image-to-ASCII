@@ -1,0 +1,17 @@
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\bin\Debug\net9.0\image-to-ASCII.exe
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\bin\Debug\net9.0\image-to-ASCII.deps.json
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\bin\Debug\net9.0\image-to-ASCII.runtimeconfig.json
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\bin\Debug\net9.0\image-to-ASCII.dll
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\bin\Debug\net9.0\image-to-ASCII.pdb
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\bin\Debug\net9.0\SixLabors.ImageSharp.dll
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to.69E28CBD.Up2Date
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.dll
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\refint\image-to-ASCII.dll
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.pdb
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\image-to-ASCII.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\git-syncs\image-to-ASCII\image-to-ASCII\obj\Debug\net9.0\ref\image-to-ASCII.dll
